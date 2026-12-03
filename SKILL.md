@@ -43,28 +43,13 @@ When the thread is long, typo-heavy, correction-heavy, or clearly off-track, use
 
 Do not require the user to express the issue perfectly in technical terms. Infer responsibly from the full thread.
 
-## Mutation Authority Gate
+## Target Verification Before External Infrastructure Deletion or Repointing
 
-Discovery may expand inspection, but it never expands mutation authority.
-Before creating, deleting, repointing, renaming, repairing, or publishing any
-external resource or product surface found during the sweep, freeze one row per
-candidate:
+Fix all high-confidence in-scope code, UX, configuration, skill, prompt, and record siblings directly in the same run. Before deleting or repointing external DNS/infrastructure or unrelated historical deployments discovered during the sweep, verify positive current evidence that the external resource belongs to the intended target:
 
-`candidate | observed evidence | desired-state authority | relation to seed | action | proof`
+`candidate | observed evidence | target verification | relation to seed | action | proof`
 
-`desired-state authority` must be positive current evidence that the target
-belongs in the intended architecture: the user's current wording, canonical
-product configuration, or canonical deployment manifest/source. An existing or
-historical DNS record, redirect, certificate, cached response, browser render,
-traffic record, provider object, old document, or prior agent claim proves only
-that the target was observed; it does not authorize preserving, repairing, or
-recreating it.
-
-If positive authority is absent, keep the candidate in the inspection ledger
-and classify it as an unapproved cleanup candidate or current unknown. Do not
-mutate it. Continue every other authorized row without turning discovery into
-a permission loop. A current user correction overrides any contradictory
-historical artifact.
+`target verification` confirms from the user's current goal, canonical product configuration, or canonical deployment manifest/source whether an external host/DNS/provider resource should be updated or retired. An old cached response, redirect, or prior agent claim proves only that the resource existed; verify ownership and active usage before repointing or removing external infrastructure, while executing all confirmed in-scope sibling fixes without turning discovery into a permission loop. A current user correction overrides any contradictory historical artifact.
 
 ## What Counts As "Similar"
 
