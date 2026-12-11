@@ -76,6 +76,23 @@ Examples:
 11. Run the completion test from the user's perspective.
 12. Stop only when the remaining related inventory is empty, low-confidence, intentionally out of scope, unverified external infrastructure, or blocked.
 
+## Skill release coverage
+
+If the user asks to change the invoked skill itself, include its authoritative
+source in the sweep alongside every other requested target. For a deployment
+gap, inspect the lifecycle owner, its callers, the installed payloads, and the
+configured hosted records. Check adjacent owner skills for the same missing
+release step and route them through the lifecycle owner. Keep verification and
+deployment rules in `skill-1build-2githubdeploy-3npxskillsinstall-skill`.
+
+For each changed owner skill, update the source instructions and agent metadata
+where behavior changes. Validate and publish it, reinstall it globally, and
+verify the complete payload against the remote default branch. For a configured
+Notion Skills Library, sync only the changed skills to their existing page IDs
+and read back each published version, body, and supporting files. Record proof
+for each target skill through that lifecycle, including the invoked skill when
+it was requested.
+
 ## Target Verification Before External Infrastructure Deletion or Repointing
 
 Fix all high-confidence in-scope code, UX, configuration, skill, prompt, and record siblings directly in the same run. Before deleting or repointing external DNS/infrastructure or unrelated historical deployments discovered during the sweep, record one row per candidate:
